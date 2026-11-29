@@ -9,5 +9,6 @@ wheels/
 # Virtual environments
 .venv
 
-# Bases de dados
+# Outros
 /1.data
+/0.docs_aulas
